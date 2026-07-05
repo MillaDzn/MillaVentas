@@ -1,1 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milla Dzn - Diseños y Servicios Digitales</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #0a0412;
+            color: #e0d6ff;
+            background-image: radial-gradient(#8b5cf6 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        nav {
+            background: #1a0f2e;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            border-bottom: 2px solid #8b5cf6;
+            z-index: 100;
+        }
+        nav a {
+            color: #c084fc;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 600;
+        }
+        nav a:hover { color: #fff; }
+        header {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(180deg, #4c1d95 0%, #0a0412 100%);
+        }
+        header h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.5em;
+            color: #c084fc;
+            text-shadow: 0 0 15px #8b5cf6;
+        }
+        .moño { font-size: 2.5em; }
+        section { padding: 60px 10%; max-width: 1100px; margin: auto; }
+        h2 {
+            font-family: 'Dancing Script', cursive;
+            color: #c084fc;
+            font-size: 2.5em;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #1a0f2e;
+            padding: 25px;
+            border-radius: 20px;
+            border: 2px solid #8b5cf6;
+            box-shadow: 0 0 15px rgba(139,92,246,0.2);
+            transition: 0.3s;
+            text-align: center;
+        }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 0 25px #8b5cf6; }
+        .galeria { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .galeria img { width: 100%; border-radius: 15px; border: 3px solid #8b5cf6; }
+        .precios table {
+            width: 100%;
+            background: #1a0f2e;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid #8b5cf6;
+        }
+        .precios td { padding: 15px; border-bottom: 1px solid #4c1d95; }
+        .reglas { background: #1a0f2e; padding: 25px; border-radius: 15px; border-left: 5px solid #8b5cf6; }
+        .btn-contacto { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+        .btn {
+            background: linear-gradient(90deg, #8b5cf6, #4c1d95);
+            color: white;
+            padding: 14px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 0 15px rgba(139,92,246,0.4);
+            transition: 0.3s;
+        }
+        .btn:hover { transform: scale(1.1); }
+        footer { text-align: center; padding: 40px; color: #8b5cf6; border-top: 1px solid #4c1d95; }
+    </style>
+</head>
+<body>
 
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#galeria">Referencias</a>
+    <a href="#precios">Precios</a>
+    <a href="#reglas">Reglas</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<header id="inicio">
+    <div class="moño">🎀</div>
+    <h1>Milla Dzn</h1>
+    <p>Diseñadora Digital | Ilustraciones & New Post Dzn</p>
+</header>
+
+<section id="servicios">
+    <h2>Mis Servicios</h2>
+    <div class="grid">
+        <div class="card">✒️ <b>Caligráficos</b></div>
+        <div class="card">📄 <b>Plantillas</b></div>
+        <div class="card">🧩 <b>Mosaicos</b></div>
+        <div class="card">📱 <b>New Post Dzn</b></div>
+        <div class="card">💧 <b>Marca de agua simple</b></div>
+        <div class="card">🌸 <b>Marca de agua temática</b></div>
+        <div class="card">🎨 <b>Marca de agua con ilustración</b></div>
+        <div class="card">🖼️ <b>Banners</b></div>
+        <div class="card">📺 <b>Servicios Streaming</b></div>
+    </div>
+</section>
+
+<section id="galeria">
+    <h2>Referencias <span style="color:#c084fc">♡</span></h2>
+    <div class="galeria">
+        <img src="https://via.placeholder.com/300x300/4c1d95/ffffff?text=Caligráfico" alt="caligrafia">
+        <img src="https://via.placeholder.com/300x300/4c1d95/ffffff?text=Mosaico" alt="mosaico">
+        <img src="https://via.placeholder.com/300x300/4c1d95/ffffff?text=Banner" alt="banner">
+        <img src="https://via.placeholder.com/300x300/4c1d95/ffffff?text=New+Post" alt="new post">
+    </div>
+</section>
+
+<section id="precios" class="precios">
+    <h2>Catálogo de Precios</h2>
+    <table>
+        <tr><td>Caligráficos</td><td>$6</td></tr>
+        <tr><td>Plantillas</td><td>$8</td></tr>
+        <tr><td>Mosaicos</td><td>$10</td></tr>
+        <tr><td>New Post Dzn</td><td>$5</td></tr>
+        <tr><td>Marca de agua simple</td><td>$3</td></tr>
+        <tr><td>Marca de agua temática</td><td>$5</td></tr>
+        <tr><td>Marca de agua con ilustración</td><td>$8</td></tr>
+        <tr><td>Banners</td><td>$12</td></tr>
+        <tr><td>Servicios Streaming</td><td>$15</td></tr>
+    </table>
+</section>
+
+<section id="reglas">
+    <h2>Reglas</h2>
+    <div class="reglas">
+        <p>🎀 <b>Tiempos de entrega:</b> 3 a 5 días hábiles</p>
+        <p>🎀 <b>Adelanto:</b> 50% para iniciar el trabajo</p>
+        <p>🎀 <b>Correcciones:</b> 2 incluidas por pedido</p>
+        <p>🎀 <b>No reembolsos</b> una vez iniciado el diseño</p>
+        <p>🎀 <b>Uso personal:</b> No revender sin permiso</p>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>Contáctame <span style="color:#c084fc">♡</span></h2>
+    <div class="btn-contacto">
+        <a href="https://wa.me/51999999" class="btn">WhatsApp</a>
+        <a href="https://instagram.com/tuusuario" class="btn">Instagram</a>
+    </div>
+</section>
+
+<footer>
+    Hecho con magia por Milla Dzn <span style="color:#c084fc">♡</span> 🎀
+</footer>
+
+</body>
+  </html>

@@ -19,18 +19,24 @@
         .card { background: #1a0f2e; padding: 25px; border-radius: 20px; border: 2px solid #8b5cf6; text-align: center; display: flex; flex-direction: column; }
         .card:hover { transform: translateY(-5px); box-shadow: 0 0 25px #8b5cf6; }
         .precio-card { color: #c084fc; font-size: 1.3em; font-weight: 600; margin: 10px 0; }
-        .btn-comprar { background: linear-gradient(90deg, #25D366, #128C7E); color: white; padding: 12px 20px; border-radius: 50px; text-decoration: none; font-weight: 600; margin-top: auto; display: block; }
-        .btn-comprar:hover { transform: scale(1.05); box-shadow: 0 0 15px #25D366; }
+        .btn-comprar { background: linear-gradient(90deg, #8b5cf6, #4c1d95); color: white; padding: 12px 20px; border-radius: 50px; text-decoration: none; font-weight: 600; margin-top: auto; display: block; cursor: pointer; border: none; font-size: 1em; }
+        .btn-comprar:hover { transform: scale(1.05); box-shadow: 0 0 15px #8b5cf6; }
         .precios table { width: 100%; background: #1a0f2e; border-radius: 15px; overflow: hidden; border: 1px solid #8b5cf6; }
         .precios td { padding: 16px; border-bottom: 1px solid #4c1d95; }
         .precio { color: #c084fc; font-weight: 600; text-align: right; }
-        .pagos { background: #1a0f2e; padding: 30px; border-radius: 20px; border: 2px dashed #8b5cf6; text-align: center; }
-        .pagos-item { font-size: 1.2em; margin: 15px 0; }
         .reglas { background: #1a0f2e; padding: 25px; border-radius: 15px; border-left: 5px solid #8b5cf6; }
         .btn-contacto { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
         .btn { background: linear-gradient(90deg, #8b5cf6, #4c1d95); color: white; padding: 14px 30px; border-radius: 50px; text-decoration: none; font-weight: 600; }
         footer { text-align: center; padding: 40px; color: #8b5cf6; border-top: 1px solid #4c1d95; }
         small { color: #a78bfa; font-size: 0.85em; }
+
+        /* MODAL DE PAGO */
+        .modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.8); }
+        .modal-content { background: #1a0f2e; margin: 10% auto; padding: 30px; border: 2px solid #8b5cf6; border-radius: 20px; width: 90%; max-width: 500px; text-align: center; }
+        .close { color: #c084fc; float: right; font-size: 28px; font-weight: bold; cursor: pointer; }
+        .pagos-item { font-size: 1.1em; margin: 15px 0; }
+        .dato-pago { background:#0a0412; padding:15px; border-radius:10px; margin:10px 0; border:1px solid #8b5cf6; text-align: left; }
+        .btn-whatsapp { background: linear-gradient(90deg, #25D366, #128C7E); color: white; padding: 14px 30px; border-radius: 50px; text-decoration: none; font-weight: 600; display: block; margin-top: 20px; }
     </style>
 </head>
 <body>
@@ -39,7 +45,6 @@
     <a href="#inicio">Inicio</a>
     <a href="#servicios">Servicios</a>
     <a href="#precios">Precios</a>
-    <a href="#pagos">Pagos</a>
     <a href="#reglas">Reglas</a>
     <a href="#contacto">Contacto</a>
 </nav>
@@ -53,15 +58,51 @@
 <section id="servicios">
     <h2>Mis Servicios</h2>
     <div class="grid">
-        <div class="card"><div>✒️ <b>Caligráficos</b></div><div class="precio-card">$1.000 CLP</div><a href="https://wa.me/56932884244?text=Hola%20Milla%20Dzn%20🎀%20Quiero%20pedir:%20Caligráficos%20$1.000CLP" class="btn-comprar">Pedir por WhatsApp</a></div>
-        <div class="card"><div>📄 <b>Plantillas</b><br><small>P. 2-0 2-1 | P. Captura | P. Resultados</small></div><div class="precio-card">$2.000 CLP</div><a href="https://wa.me/56932884244?text=Hola%20Milla%20Dzn%20🎀%20Quiero%20pedir:%20Plantillas%20$2.000CLP" class="btn-comprar">Pedir por WhatsApp</a></div>
-        <div class="card"><div>🧩 <b>Mosaicos</b></div><div class="precio-card">$1.000 CLP</div><a href="https://wa.me/56932884244?text=Hola%20Milla%20Dzn%20🎀%20Quiero%20pedir:%20Mosaicos%20$1.000CLP" class="btn-comprar">Pedir por WhatsApp</a></div>
-        <div class="card"><div>📱 <b>New Post Dzn</b><br><small>Incluye: Referencias + Contáctame</small></div><div class="precio-card">$2.000 CLP</div><a href="https://wa.me/56932884244?text=Hola%20Milla%20Dzn%20🎀%20Quiero%20pedir:%20New%20Post%20Dzn%20$2.000CLP" class="btn-comprar">Pedir por WhatsApp</a></div>
-        <div class="card"><div>💧 <b>Marca de agua simple</b></div><div class="precio-card">$200 CLP</div><a href="https://wa.me/56932884244?text=Hola%20Milla%20Dzn%20🎀%20Quiero%20pedir:%20Marca%20de%20agua%20simple%20$200CLP" class="btn-comprar">Pedir por WhatsApp</a></div>
-        <div class="card"><div>🌸 <b>Marca de agua temática</b></div><div class="precio-card">$500 CLP</div><a href="https://wa.me/56932884244?text=Hola%20Milla%20Dzn%20🎀%20Quiero%20pedir:%20Marca%20de%20agua%20temática%20$500CLP" class="btn-comprar">Pedir por WhatsApp</a></div>
-        <div class="card"><div>🎨 <b>Marca de agua con ilustración</b></div><div class="precio-card">$900 CLP</div><a href="https://wa.me/56932884244?text=Hola%20Milla%20Dzn%20🎀%20Quiero%20pedir:%20Marca%20de%20agua%20con%20ilustración%20$900CLP" class="btn-comprar">Pedir por WhatsApp</a></div>
-        <div class="card"><div>🖼️ <b>Banners</b></div><div class="precio-card">$2.000 CLP</div><a href="https://wa.me/56932884244?text=Hola%20Milla%20Dzn%20🎀%20Quiero%20pedir:%20Banners%20$2.000CLP" class="btn-comprar">Pedir por WhatsApp</a></div>
-        <div class="card"><div>📒 <b>Catálogo de precios</b></div><div class="precio-card">$1.000 CLP</div><a href="https://wa.me/56932884244?text=Hola%20Milla%20Dzn%20🎀%20Quiero%20pedir:%20Catálogo%20de%20precios%20$1.000CLP" class="btn-comprar">Pedir por WhatsApp</a></div>
+        <div class="card">
+            <div>✒️ <b>Caligráficos</b></div>
+            <div class="precio-card">$1.000 CLP</div>
+            <button class="btn-comprar" onclick="abrirModal('Caligráficos', '$1.000 CLP')">Comprar</button>
+        </div>
+        <div class="card">
+            <div>📄 <b>Plantillas</b><br><small>P. 2-0 2-1 | P. Captura | P. Resultados</small></div>
+            <div class="precio-card">$2.000 CLP</div>
+            <button class="btn-comprar" onclick="abrirModal('Plantillas', '$2.000 CLP')">Comprar</button>
+        </div>
+        <div class="card">
+            <div>🧩 <b>Mosaicos</b></div>
+            <div class="precio-card">$1.000 CLP</div>
+            <button class="btn-comprar" onclick="abrirModal('Mosaicos', '$1.000 CLP')">Comprar</button>
+        </div>
+        <div class="card">
+            <div>📱 <b>New Post Dzn</b><br><small>Incluye: Referencias + Contáctame</small></div>
+            <div class="precio-card">$2.000 CLP</div>
+            <button class="btn-comprar" onclick="abrirModal('New Post Dzn', '$2.000 CLP')">Comprar</button>
+        </div>
+        <div class="card">
+            <div>💧 <b>Marca de agua simple</b></div>
+            <div class="precio-card">$200 CLP</div>
+            <button class="btn-comprar" onclick="abrirModal('Marca de agua simple', '$200 CLP')">Comprar</button>
+        </div>
+        <div class="card">
+            <div>🌸 <b>Marca de agua temática</b></div>
+            <div class="precio-card">$500 CLP</div>
+            <button class="btn-comprar" onclick="abrirModal('Marca de agua temática', '$500 CLP')">Comprar</button>
+        </div>
+        <div class="card">
+            <div>🎨 <b>Marca de agua con ilustración</b></div>
+            <div class="precio-card">$900 CLP</div>
+            <button class="btn-comprar" onclick="abrirModal('Marca de agua con ilustración', '$900 CLP')">Comprar</button>
+        </div>
+        <div class="card">
+            <div>🖼️ <b>Banners</b></div>
+            <div class="precio-card">$2.000 CLP</div>
+            <button class="btn-comprar" onclick="abrirModal('Banners', '$2.000 CLP')">Comprar</button>
+        </div>
+        <div class="card">
+            <div>📒 <b>Catálogo de precios</b></div>
+            <div class="precio-card">$1.000 CLP</div>
+            <button class="btn-comprar" onclick="abrirModal('Catálogo de precios', '$1.000 CLP')">Comprar</button>
+        </div>
     </div>
 </section>
 
@@ -80,32 +121,6 @@
         <tr><td>Servicios Streaming</td><td class="precio">Depende de cada cuenta</td></tr>
         <tr><td>Reglas<br><small>2x diseños</small></td><td class="precio">$1.000 CLP</td></tr>
     </table>
-</section>
-
-<section id="pagos">
-    <h2>Métodos de Pago ✨</h2>
-    <div class="pagos">
-        
-        <div class="pagos-item">💜 <b>Prepago Tenpo</b></div>
-        <div style="background:#0a0412; padding:15px; border-radius:10px; margin:10px 0; border:1px solid #8b5cf6;">
-            <p><b>Titular:</b> Millaray Vidal</p>
-            <p><b>RUT:</b> 22.911.159-0</p>
-            <p><b>Banco:</b> Prepago Tenpo</p>
-            <p><b>Tipo:</b> Cuenta Vista</p>
-            <p><b>N° Cuenta:</b> 111122911159</p>
-        </div>
-
-        <div class="pagos-item">🏦 <b>Banco Estado - Cuenta RUT</b></div>
-        <div style="background:#0a0412; padding:15px; border-radius:10px; margin:10px 0; border:1px solid #8b5cf6;">
-            <p><b>Titular:</b> Millaray Vidal</p>
-            <p><b>RUT:</b> 22.911.159-0</p>
-            <p><b>Tipo:</b> Cuenta RUT Banco Estado</p>
-        </div>
-
-        <div class="pagos-item">💎 <b>Diamantes</b></div>
-        
-        <p style="margin-top:20px;"><small>El pago es 50% adelanto para iniciar 🎀<br>Envía el comprobante por WhatsApp</small></p>
-    </div>
 </section>
 
 <section id="reglas">
@@ -130,5 +145,62 @@
     Hecho con magia por Milla Dzn <span style="color:#c084fc">♡</span> 🎀
 </footer>
 
+<!-- MODAL -->
+<div id="modalPago" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="cerrarModal()">&times;</span>
+    <h2 id="tituloServicio">Comprar</h2>
+    <p id="precioServicio" style="color:#c084fc; font-size:1.5em; margin:10px 0;"></p>
+    
+    <h3 style="margin-top:20px;">Elige tu método de pago ✨</h3>
+    
+    <div class="pagos-item">💜 <b>Prepago Tenpo</b></div>
+    <div class="dato-pago">
+        <p><b>Titular:</b> Millaray Vidal</p>
+        <p><b>RUT:</b> 22.911.159-0</p>
+        <p><b>Banco:</b> Prepago Tenpo</p>
+        <p><b>Tipo:</b> Cuenta Vista</p>
+        <p><b>N° Cuenta:</b> 111122911159</p>
+    </div>
+
+    <div class="pagos-item">🏦 <b>Banco Estado - Cuenta RUT</b></div>
+    <div class="dato-pago">
+        <p><b>Titular:</b> Millaray Vidal</p>
+        <p><b>RUT:</b> 22.911.159-0</p>
+        <p><b>Tipo:</b> Cuenta RUT Banco Estado</p>
+    </div>
+
+    <div class="pagos-item">💎 <b>Diamantes</b></div>
+    <div class="dato-pago">
+        <p><b>Usuario:</b> Millakla ˣ⁷</p>
+        <p><b>Región:</b> Sur</p>
+        <p><b>ID:</b> 2225282302</p>
+    </div>
+
+    <p style="margin:15px 0;"><small>Paga el 50% de adelanto y envía el comprobante 🎀</small></p>
+    <a id="btnComprobante" href="#" class="btn-whatsapp">Enviar comprobante por WhatsApp</a>
+  </div>
+</div>
+
+<script>
+function abrirModal(servicio, precio) {
+    document.getElementById('modalPago').style.display = 'block';
+    document.getElementById('tituloServicio').innerText = 'Comprar: ' + servicio;
+    document.getElementById('precioServicio').innerText = precio;
+    document.getElementById('btnComprobante').href = 
+        `https://wa.me/56932884244?text=Hola%20Milla%20Dzn%20🎀%20Ya%20pagué%20el%2050%%20de:%20${servicio}%20${precio}%20[Adjunto%20comprobante]`;
+}
+
+function cerrarModal() {
+    document.getElementById('modalPago').style.display = 'none';
+}
+
+window.onclick = function(event) {
+    if (event.target == document.getElementById('modalPago')) {
+        cerrarModal();
+    }
+}
+</script>
+
 </body>
-</html>
+                                                                                          </html>
